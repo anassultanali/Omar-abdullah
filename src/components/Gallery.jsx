@@ -2,7 +2,7 @@ import { Expand } from 'lucide-react';
 import React, { useState } from 'react';
 
 const projectsData = [
-  { id: 1, title: 'هوية بصرية لشركة تقنية', category: 'branding', image: '../../public/img (1).webp' },
+  { id: 1, title: 'هوية بصرية لشركة تقنية', category: 'branding', image: '../../public/img (1).png' },
   { id: 2, title: 'واجهة تطبيق تسوق', category: 'ui-ux', image: '../../public/img (2).webp' },
   { id: 3, title: 'تصميم بوستر إعلاني', category: 'social', image: '../../public/img (3).webp' },
   { id: 4, title: 'شعار ومطبوعات مطعم', category: 'branding', image: '../../public/img (4).webp' },
