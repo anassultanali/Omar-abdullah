@@ -11,24 +11,10 @@ import {
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const skills = [
-  "Adobe Photoshop",
-  "Adobe Illustrator",
-  "Adobe InDesign",
-  "Figma",
-  "Brand Identity",
-  "Typography",
-  "Layout Design",
-  "UI/UX Design",
-  "Motion Graphics",
-  "Adobe After Effects",
-  "Adobe Premiere Pro",
-  "Design Systems",
-  "Logo Design",
-  "Color Theory",
-  "Print & Packaging",
-  "Social Media Design",
-  "Art Direction",
-  "3D Modeling (Blender)",
+  "تصاميم سيئة",
+  "أفكار قديمة ",
+  "ألوان غير متناسقة",
+  "تقليد",
 ];
 
 export const Hero = () => {
@@ -82,8 +68,9 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                أهلاً، أنا أنس سلطان مصمم جرافيك متخصص في الإعلانات، المحتوى الرقمي، والتسويق البصري. أصمم واجهات وتصاميم تُحرك المشاعر، تلفت الانتباه، وتحقق النتائج.
+                أهلاً، أنا <strong className="text-primary">عمر بــلســة</strong> مصمم جرافيك متخصص في الإعلانات، المحتوى الرقمي، والتسويق البصري. أصمم واجهات وتصاميم تُحرك المشاعر، تلفت الانتباه، وتحقق النتائج.
               </p>
+              
             </div>
 
             {/* CTAs */}
@@ -127,7 +114,7 @@ export const Hero = () => {
               />
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
-                  src="/profile-photo.jpg"
+                  src="/profile-photo.png"
                   alt="Pedro Machado"
                   className="w-full aspect-[4/5] object-cover rounded-2xl"
                 />
@@ -156,7 +143,6 @@ export const Hero = () => {
         {/* Skills Section */}
         <div className="mt-20 animate-fade-in animation-delay-600">
           <p className="text-sm text-muted-foreground mb-6 text-center">
-            البرامج و الأدوات التي أستخدمها
           </p>
           <div className="relative overflow-hidden">
             <div

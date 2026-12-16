@@ -23,7 +23,7 @@ export const Footer = () => {
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
             <a href="#" className="text-xl text-primary font-bold tracking-tight">
-              Anas<span className="text-white">Sultan</span>
+              Omar<span className="text-white">Design</span>
             </a>
             <p className="text-sm text-muted-foreground mt-2">
               {/* ------------------------ */}

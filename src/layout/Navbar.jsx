@@ -34,7 +34,7 @@ export const Navbar = () => {
           href="#"
           className="text-xl font-bold tracking-tight hover:text-primary"
         >
-         <span className="text-primary">Anas</span>Sultan
+         <span className="text-primary">Omar</span>Design
         </a>
 
         {/* Desktop Nav */}
